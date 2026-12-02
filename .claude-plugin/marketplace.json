@@ -1,0 +1,57 @@
+{
+  "name": "d365-fraud-skills",
+  "description": "Skills-only, evidence-grounded Dynamics 365 fraud-risk investigation workflows.",
+  "owner": {
+    "name": "D365 Fraud Skills maintainers"
+  },
+  "plugins": [
+    {
+      "name": "procurement",
+      "source": "./plugins/procurement",
+      "description": "28 read-only D365 procurement risk-investigation skills.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "sales",
+      "source": "./plugins/sales",
+      "description": "20 read-only D365 sales risk-investigation skills.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "finance",
+      "source": "./plugins/finance",
+      "description": "20 read-only D365 finance and general ledger risk-investigation skills.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "inventory",
+      "source": "./plugins/inventory",
+      "description": "20 read-only D365 inventory risk-investigation skills.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "accounts-payable",
+      "source": "./plugins/accounts-payable",
+      "description": "20 read-only D365 accounts payable risk-investigation skills.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "accounts-receivable",
+      "source": "./plugins/accounts-receivable",
+      "description": "20 read-only D365 accounts receivable risk-investigation skills.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "cash-bank",
+      "source": "./plugins/cash-bank",
+      "description": "20 read-only D365 cash and bank risk-investigation skills.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "employee-expenses",
+      "source": "./plugins/employee-expenses",
+      "description": "20 read-only D365 employee expenses risk-investigation skills.",
+      "version": "1.0.0"
+    }
+  ]
+}

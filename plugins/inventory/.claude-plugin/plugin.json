@@ -1,0 +1,8 @@
+{
+  "name": "inventory",
+  "version": "1.0.0",
+  "description": "20 evidence-grounded Dynamics 365 inventory investigation workflows. No transaction actions, runtime code, or connectors.",
+  "author": {
+    "name": "D365 Fraud Skills maintainers"
+  }
+}
